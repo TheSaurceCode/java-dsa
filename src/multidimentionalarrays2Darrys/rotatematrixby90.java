@@ -16,6 +16,21 @@ public class rotatematrixby90 {
         }
 
 
+
+
+
+        for (int i = 0; i < m; i++) {
+            int a =0, b=m-1;
+            while (a<b) {
+                int temp = arr[i][a];
+                arr[i][a]=arr[i][b];
+                arr[i][b]=temp;
+                a++;
+                b--;
+            }
+        }
+
+
         for (int[] is : arr) {
             for (int is2 : is) {
                 System.out.print(is2+" ");
